@@ -1,0 +1,25 @@
+    <div data-directory="app">
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="hero-eyebrow">The collection</p>
+          <h1>Apps</h1>
+          <p class="lead">Example web applications with links to the live app and its GitHub source. The instructor built these examples using public or synthetic data.</p>
+          <label class="search directory-search" hidden><span class="sr-only">Search apps</span><input type="search" placeholder="Search apps" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
+          <ul class="hero-proof">
+            <li>Open in your browser</li>
+            <li>Public or synthetic data</li>
+            <li>Source on GitHub</li>
+          </ul>
+        </div>
+      </section>
+      <section class="wrap directory" aria-label="Project directory">
+        <div class="toolbar">
+          <div class="chips" role="group" aria-label="Filter by category" hidden>${chips}</div>
+          <p class="result-count" role="status">${count}</p>
+        </div>
+        <div class="directory-grid">
+          ${cards}
+        </div>
+        <p class="empty" hidden>No apps match. <button type="button" class="link-button" data-clear>Clear the search</button></p>
+      </section>
+    </div>

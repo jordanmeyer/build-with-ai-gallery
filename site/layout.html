@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${title}</title>
+  <meta name="description" content="${description}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${title}">
+  <meta property="og:description" content="${description}">
+  <meta property="og:url" content="${url}">
+  <meta name="theme-color" content="#012169">
+  <link rel="stylesheet" href="${base}style.css?v=${css}">
+  <script src="${base}main.js?v=${js}" defer></script>
+</head>
+<body id="top" class="app-platform">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="${base}">${name}</a>
+      <nav aria-label="Main"><a href="${base}apps/">Browse projects</a></nav>
+    </div>
+  </header>
+  <main id="main">
+${content}
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="${base}">${name}</a>
+        <p>${description}</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <div><h2>Explore</h2><a href="${base}">Home</a><a href="${base}apps/">Examples</a></div>
+        <div><h2>Featured</h2>${featured}</div>
+        <div><h2>Project</h2><a href="https://github.com/${repo}">Source on GitHub</a></div>
+      </nav>
+    </div>
+    <div class="wrap footer-base">
+      <a class="to-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

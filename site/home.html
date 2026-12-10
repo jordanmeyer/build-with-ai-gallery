@@ -1,0 +1,30 @@
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">Build with AI</p>
+          <h1>Course project gallery</h1>
+          <p class="lead">Explore the instructor’s example applications. Open a project to try it, or follow its GitHub link to see how it was built.</p>
+          <form class="hero-search" action="${base}apps/" role="search">
+            <label for="hero-q" class="sr-only">Search apps</label>
+            <input id="hero-q" name="q" type="search" placeholder="Search apps" autocomplete="off">
+            <button type="submit">Search</button>
+          </form>
+          <p class="hero-links"><a href="${base}apps/">Browse all apps</a></p>
+          <ul class="hero-proof">
+            <li>${count} working examples</li>
+            <li>Open in your browser</li>
+            <li>Source on GitHub</li>
+          </ul>
+        </div>
+        ${demo}
+      </div>
+    </section>
+    <section id="apps" class="wrap catalog" aria-labelledby="apps-title">
+      <div class="section-head">
+        <div><p class="kicker">The collection</p><h2 id="apps-title">Featured</h2></div>
+        <p>Maintainer-built examples with public or synthetic data. <a href="${base}apps/">See all apps</a></p>
+      </div>
+      <div class="cards">
+        ${cards}
+      </div>
+    </section>
