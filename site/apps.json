@@ -7,6 +7,7 @@
     "libraries": "ECharts",
     "url": "https://jordanmeyer.github.io/bab-example-madness/",
     "repository": "https://github.com/jordanmeyer/bab-example-madness",
+    "buildStory": "https://jordanmeyer.github.io/bab-example-madness/build-story.html",
     "preview": "site/assets/previews/madness-card.jpg",
     "previewAlt": "2026 men’s NCAA tournament bracket with Duke highlighted: Ken Pomeroy’s opening forecast gives Duke a 21% title chance.",
     "data": "Public historical data"
@@ -19,6 +20,7 @@
     "libraries": "Mantine · ECharts",
     "url": "https://jordanmeyer.github.io/bab-example-executive/",
     "repository": "https://github.com/jordanmeyer/bab-example-executive",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-executive/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/executive.jpg",
     "previewAlt": "Stillwater Coffee: revised live application, October 9, 2026",
     "data": "Synthetic data"
@@ -31,6 +33,7 @@
     "libraries": "Papa Parse · Arquero · ECharts",
     "url": "https://jordanmeyer.github.io/bab-example-uploads/",
     "repository": "https://github.com/jordanmeyer/bab-example-uploads",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-uploads/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/uploads.jpg",
     "previewAlt": "Common Goods: revised live application, October 9, 2026",
     "data": "Synthetic data"
@@ -43,6 +46,7 @@
     "libraries": "jStat · seedrandom · ECharts",
     "url": "https://jordanmeyer.github.io/bab-example-simulator/",
     "repository": "https://github.com/jordanmeyer/bab-example-simulator",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-simulator/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/simulator.jpg",
     "previewAlt": "Seasonal order lab: revised live application, October 9, 2026",
     "data": "Synthetic data"
@@ -55,6 +59,7 @@
     "libraries": "React Flow",
     "url": "https://jordanmeyer.github.io/bab-example-process/",
     "repository": "https://github.com/jordanmeyer/bab-example-process",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-process/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/process.jpg",
     "previewAlt": "Approval Studio: revised live application, October 9, 2026",
     "data": "Synthetic data"
@@ -67,6 +72,7 @@
     "libraries": "Frappe Gantt",
     "url": "https://jordanmeyer.github.io/bab-example-roadmap/",
     "repository": "https://github.com/jordanmeyer/bab-example-roadmap",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-roadmap/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/roadmap.jpg",
     "previewAlt": "Launch Ledger: revised live application, October 9, 2026",
     "data": "Synthetic data"
@@ -79,6 +85,7 @@
     "libraries": "Leaflet",
     "url": "https://jordanmeyer.github.io/bab-example-markets/",
     "repository": "https://github.com/jordanmeyer/bab-example-markets",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-markets/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/markets.jpg",
     "previewAlt": "Replenish: revised live application, October 9, 2026",
     "data": "Synthetic data"
@@ -91,6 +98,7 @@
     "libraries": "DuckDB-Wasm · ECharts",
     "url": "https://jordanmeyer.github.io/bab-example-sql/",
     "repository": "https://github.com/jordanmeyer/bab-example-sql",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-sql/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/sql.jpg",
     "previewAlt": "Fulfillment Lab: revised live application, October 9, 2026",
     "data": "Synthetic data"
@@ -103,6 +111,7 @@
     "libraries": "HiGHS",
     "url": "https://jordanmeyer.github.io/bab-example-optimizer/",
     "repository": "https://github.com/jordanmeyer/bab-example-optimizer",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-optimizer/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/optimizer.jpg",
     "previewAlt": "Batch & Balance: revised live application, October 9, 2026",
     "data": "Synthetic data"
@@ -115,6 +124,7 @@
     "libraries": "reveal.js",
     "url": "https://jordanmeyer.github.io/bab-example-presentation/",
     "repository": "https://github.com/jordanmeyer/bab-example-presentation",
+    "buildStory": "https://github.com/jordanmeyer/bab-example-presentation/blob/main/BUILD-STORY.md",
     "preview": "site/assets/previews/presentation.jpg",
     "previewAlt": "Desk / Day: revised live application, October 9, 2026",
     "data": "Synthetic data"

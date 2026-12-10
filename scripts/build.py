@@ -46,7 +46,10 @@ def load_apps(root):
         require(re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', app['id']) and app['id'] not in ids,
                 'site/apps.json: app IDs must be unique lowercase slugs')
         ids.add(app['id'])
-        for key in ('url', 'repository'):
+        for key in ('url', 'repository', 'buildStory'):
+            if key not in app:
+                continue
+            require(text(app[key]), f'site/apps.json: {key} must be a URL')
             url = urlsplit(app[key])
             require(url.scheme == 'https' and url.netloc and not url.username and not url.password,
                     f'site/apps.json: {key} must be an absolute HTTPS URL without credentials')
@@ -68,6 +71,8 @@ def app_preview(app, base, root):
 def app_card(app, base, root):
     words = ' '.join(app[k] for k in ('name', 'description', 'category', 'libraries', 'data')).lower()
     preview = app_preview(app, base, root)
+    story = (f'<a class="text-link" href="{escape(app["buildStory"])}" aria-label="How it was built: {escape(app["name"])}">How it was built</a>'
+             if 'buildStory' in app else '')
     return f'''<article class="card app-card" data-category="{escape(app['category'])}" data-search="{escape(words)}">
           <a class="card-shot" href="{escape(app['url'])}" tabindex="-1" aria-hidden="true"><img src="{preview}" alt="{escape(app['previewAlt'])}" loading="lazy" width="720" height="450"></a>
           <div class="card-body">
@@ -75,7 +80,8 @@ def app_card(app, base, root):
             <h3>{escape(app['name'])}</h3>
             <p class="summary">{escape(app['description'])}</p>
             <p class="card-actions"><a class="button small" href="{escape(app['url'])}" aria-label="Open {escape(app['name'])}">Open app</a>
-            <a class="text-link" href="{escape(app['repository'])}" aria-label="{escape(app['name'])} on GitHub">GitHub</a></p>
+            <a class="text-link" href="{escape(app['repository'])}" aria-label="{escape(app['name'])} on GitHub">GitHub</a>
+            {story}</p>
           </div>
         </article>'''
 
